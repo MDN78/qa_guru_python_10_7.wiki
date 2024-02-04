@@ -11,5 +11,7 @@ Welcome to the qa_guru_python_10_7 wiki!
 
 [Module zipfile](https://docs-python.ru/standart-library/modul-zipfile-python/)
 
+[Общие манипуляции с путями os.path](https://runebook.dev/ru/docs/python/library/os.path)
 
+[pathlib vs os,path](https://docs-python.ru/standart-library/modul-pathlib-python/modul-pathlib-vs-moduljam-os-os-path/)
 
